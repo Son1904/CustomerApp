@@ -1,0 +1,12 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default_config": "android"
+      },
+      "ios": {
+        "default_config": "ios"
+      }
+    }
+  }
+}
